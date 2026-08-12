@@ -1,0 +1,30 @@
+sources:
+  - name: "aws-cli"
+    type: "github_releases"
+    url: "https://api.github.com/repos/aws/aws-cli/releases"
+    
+  - name: "kubernetes"
+    type: "github_releases"
+    url: "https://api.github.com/repos/kubernetes/kubernetes/releases"
+    
+  - name: "aws-whats-new"
+    type: "rss_feed"
+    url: "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    include:
+      - "eks"
+      - "kubernetes"
+      - "lambda"
+    exclude:
+      - "preview"
+
+  - name: "go-blog"
+    type: "rss_feed"
+    url: "https://go.dev/blog/feed.atom"
+
+  - name: "docker-blog"
+    type: "rss_feed"
+    url: "https://www.docker.com/blog/feed/"
+    
+  - name: "github-changelog"
+    type: "rss_feed"
+    url: "https://github.blog/changelog/feed/"

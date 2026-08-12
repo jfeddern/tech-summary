@@ -1,0 +1,28 @@
+# Compiled binary. Anchored to the repository root so cmd/tech-summary/ is still tracked.
+/tech-summary
+
+# Go build and test artifacts
+*.exe
+*.test
+*.out
+
+# Duplicate detection state. Local to whoever ran the tool.
+.tech-summary-seen.json
+
+# Local configuration. Copied from examples/config.yaml and edited per machine.
+/config.yaml
+
+# Credentials
+.env
+.env.*
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Claude Code machine-local permissions
+.claude/settings.local.json
+
+# macOS
+.DS_Store
